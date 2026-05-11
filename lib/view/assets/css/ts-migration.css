@@ -1,0 +1,378 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap');
+
+:root {
+    --ts-primary: #4F46E5;
+    --ts-primary-hover: #4338ca;
+    --ts-accent: #7c3aed;
+    --ts-bg: #f8fafc;
+    --ts-card-bg: #ffffff;
+    --ts-border: #e2e8f0;
+    --ts-text: #1e293b;
+    --ts-text-dim: #64748b;
+    --ts-success: #10b981;
+    --ts-danger: #ef4444;
+    --ts-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.02);
+}
+
+/* Base Override */
+.ai1wm-container {
+    font-family: 'Outfit', sans-serif !important;
+    background: #f1f5f9 !important;
+    color: var(--ts-text) !important;
+    padding: 30px !important;
+    border-radius: 20px !important;
+    margin: 20px !important;
+    box-shadow: var(--ts-shadow) !important;
+    border: 1px solid var(--ts-border) !important;
+    max-width: 98% !important;
+    width: auto !important;
+    position: relative;
+    /* overflow: hidden; Removed to allow popup visibility */
+}
+
+.ai1wm-holder {
+    background: var(--ts-card-bg) !important;
+    border: 1px solid var(--ts-border) !important;
+    border-radius: 24px !important;
+    padding: 40px !important;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Headers */
+.ai1wm-container h1 {
+    font-size: 2.2rem !important;
+    font-weight: 700 !important;
+    color: var(--ts-text) !important;
+    margin-bottom: 25px !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+}
+
+.ai1wm-container h1 i {
+    color: var(--ts-primary) !important;
+    background: #ffffff !important;
+    padding: 10px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Layout Optimization */
+.ai1wm-row {
+    display: flex !important;
+    width: 100% !important;
+    justify-content: space-between !important;
+    align-items: stretch !important; /* Matches height of columns */
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.ai1wm-left {
+    width: 60% !important; /* Made main box slightly narrower to increase gap */
+    float: none !important;
+    margin: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+.ai1wm-left .ai1wm-holder {
+    height: 100% !important;
+    flex: 1 !important;
+    box-sizing: border-box !important;
+}
+
+.ai1wm-right {
+    width: 20% !important; /* Made sidebar even narrower for a cleaner look */
+    float: none !important;
+    margin: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 25px !important;
+}
+
+/* Sidebar Custom Styling */
+.ts-sidebar-card {
+    background: #ffffff !important;
+    border: 1px solid var(--ts-border) !important;
+    border-radius: 20px !important;
+    padding: 30px !important; /* Increased padding */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05) !important;
+    margin-bottom: 0 !important;
+    box-sizing: border-box !important;
+}
+
+.ts-sidebar-card h3 {
+    font-size: 1.1rem !important;
+    font-weight: 700 !important;
+    margin-top: 0 !important;
+    color: var(--ts-primary) !important;
+}
+
+.ts-sidebar-card p {
+    font-size: 0.9rem !important;
+    color: var(--ts-text-dim) !important;
+    line-height: 1.5 !important;
+}
+
+.ts-support-btn {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    text-align: center !important;
+    background: var(--ts-primary) !important;
+    color: #fff !important;
+    padding: 14px !important;
+    border-radius: 12px !important;
+    margin-top: 25px !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    transition: all 0.2s !important;
+}
+
+.ts-support-btn:hover {
+    background: var(--ts-primary-hover) !important;
+    transform: translateY(-2px) !important;
+}
+
+/* Buttons */
+.ai1wm-button-green, .ai1wm-button-blue, .ai1wm-button-group {
+    border: none !important; /* Removed legacy green border */
+    background: transparent !important;
+    display: inline-block !important;
+    padding: 14px 28px !important;
+    border-radius: 12px !important;
+    font-weight: 600 !important;
+    font-size: 0.95rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    cursor: pointer !important;
+}
+
+.ai1wm-button-green {
+    background: var(--ts-primary) !important;
+    color: white !important;
+    box-shadow: 0 4px 6px -1px rgba(79, 70, 229, 0.2) !important;
+    border: none !important;
+}
+
+.ai1wm-button-green:hover {
+    background: var(--ts-primary-hover) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 10px 15px -3px rgba(79, 70, 229, 0.3) !important;
+}
+
+/* Trigger Button (Export To / Import From) specific styling - Compact Version */
+.ai1wm-button-main {
+    border: 1.5px solid var(--ts-primary) !important;
+    border-radius: 10px !important;
+    padding: 8px 16px 8px 45px !important; /* Smaller padding */
+    background: white !important;
+    color: var(--ts-primary) !important;
+    font-weight: 700 !important;
+    font-size: 0.85rem !important; /* Smaller font */
+    text-transform: uppercase !important;
+    transition: all 0.3s !important;
+    position: relative !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    cursor: pointer !important;
+}
+
+.ai1wm-button-main:hover {
+    background: #f5f7ff !important;
+}
+
+/* Icon lines positioning fix for smaller button */
+.ai1mw-lines {
+    position: absolute !important;
+    left: 15px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    width: 18px !important;
+    height: 12px !important;
+    margin: 0 !important;
+}
+
+.ai1wm-line {
+    background: var(--ts-primary) !important;
+    height: 2px !important;
+    width: 100% !important;
+    position: absolute !important;
+}
+
+/* Dropdown specific button styling */
+#ai1wm-import-from-button, #ai1wm-export-to-button {
+    background: var(--ts-primary) !important;
+    border-radius: 12px !important;
+    padding: 15px 30px !important;
+}
+
+/* Popup Modal Styling for Dropdowns */
+.ai1wm-dropdown-menu {
+    position: fixed !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) scale(0.9) !important;
+    width: 500px !important;
+    max-width: 90% !important;
+    height: auto !important; /* Override plugin's fixed height */
+    max-height: 80vh !important;
+    overflow-y: auto !important;
+    background: #ffffff !important;
+    border: none !important;
+    border-radius: 24px !important;
+    box-shadow: 0 0 0 1000px rgba(0, 0, 0, 0.5), 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
+    padding: 40px !important;
+    z-index: 99999999 !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    display: block !important; /* Keep block but hide via opacity/visibility */
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+    pointer-events: none !important;
+}
+
+/* Triggered when parent has .ai1wm-open class (standard plugin behavior) */
+.ai1wm-open > .ai1wm-dropdown-menu,
+.ai1wm-dropdown-menu[style*="display: block"], 
+.ai1wm-dropdown-menu[style*="display:block"] {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: translate(-50%, -50%) scale(1) !important;
+    pointer-events: auto !important;
+    overflow-x: hidden !important;
+}
+
+/* Modal Title */
+.ai1wm-dropdown-menu::before {
+    content: 'SELECT SOURCE';
+    display: block;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--ts-text);
+    margin-bottom: 25px;
+    text-align: center;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 20px;
+}
+
+/* Functional Close Button (X) */
+.ai1wm-modal-close-trigger {
+    position: absolute !important;
+    top: 20px !important;
+    right: 25px !important;
+    font-size: 1.4rem !important;
+    font-weight: 500 !important;
+    color: var(--ts-text-dim) !important;
+    cursor: pointer !important;
+    transition: all 0.2s !important;
+    z-index: 100 !important;
+    line-height: 1 !important;
+    width: 30px !important;
+    height: 30px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 50% !important;
+}
+
+.ai1wm-modal-close-trigger:hover {
+    background: #fee2e2 !important;
+    color: var(--ts-danger) !important;
+    transform: rotate(90deg) !important;
+}
+
+/* Grid layout for options - Forced to 2 columns for a better look */
+.ai1wm-dropdown-menu ul {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 15px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+    width: 100% !important;
+}
+
+.ai1wm-dropdown-menu li {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+}
+
+.ai1wm-dropdown-menu li a {
+    display: block !important; /* Changed from flex to block to ensure clickability */
+    padding: 20px 10px !important;
+    background: #f8fafc !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 12px !important;
+    color: var(--ts-text) !important;
+    font-weight: 600 !important;
+    font-size: 0.9rem !important;
+    text-align: center !important;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    text-transform: capitalize !important;
+    text-decoration: none !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+}
+
+.ai1wm-dropdown-menu li a:hover {
+    background: #eef2ff !important;
+    border-color: var(--ts-primary) !important;
+    color: var(--ts-primary) !important;
+    transform: translateY(-3px) !important;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.1) !important;
+}
+
+/* Responsive adjustment for small screens */
+@media screen and (max-width: 480px) {
+    .ai1wm-dropdown-menu ul {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+.ai1wm-dropdown-menu li a:hover {
+    background: #f1f5f9 !important;
+    color: var(--ts-primary) !important;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.ai1wm-container {
+    animation: fadeIn 0.4s ease-out;
+}
+
+/* Responsiveness Fix */
+@media screen and (max-width: 1200px) {
+    .ai1wm-row {
+        flex-direction: column !important;
+    }
+    
+    .ai1wm-left, .ai1wm-right {
+        width: 100% !important;
+        margin-bottom: 20px !important;
+    }
+}
+
+@media screen and (max-width: 782px) {
+    .ai1wm-container {
+        margin: 10px !important;
+        padding: 20px !important;
+    }
+    
+    .ai1wm-container h1 {
+        font-size: 1.6rem !important;
+    }
+    
+    .ai1wm-holder {
+        padding: 20px !important;
+    }
+}
